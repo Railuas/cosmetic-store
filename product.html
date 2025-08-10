@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurelia Luxe — Timeless Beauty</title>
+  <meta name="description" content="Aurelia Luxe is a modern, luxurious cosmetics boutique offering clean, cruelty-free skincare and makeup crafted with botanical actives and elegant design.">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="text-slate-900 bg-white selection:bg-amber-200/40">
+  
+<header class="border-b border-slate-100 bg-white/80 backdrop-blur sticky top-0 z-50">
+  <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2">
+      <img src="assets/icons/favicon-32.png" alt="Aurelia Luxe logo" class="w-8 h-8 rounded-full ring-1 ring-amber-400/50">
+      <span class="text-xl font-semibold tracking-tight">Aurelia Luxe</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="shop.html" class="hover:text-amber-600">Shop</a>
+      <a href="about.html" class="hover:text-amber-600">About</a>
+      <a href="contact.html" class="hover:text-amber-600">Contact</a>
+    </nav>
+    <div class="flex items-center gap-4">
+      <a href="shop.html" class="hidden sm:inline-flex items-center rounded-full border px-4 py-2 hover:bg-slate-50">Explore</a>
+      <a href="cart.html" class="relative">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.436M7.5 14.25h10.036c.708 0 1.329-.47 1.494-1.16l1.616-6.723A1.125 1.125 0 0019.555 5.25H5.106M7.5 14.25l-2.394-8.979M7.5 14.25l-.92 3.682a1.125 1.125 0 001.09 1.393h11.027M16.5 18.75a.75.75 0 100 1.5.75.75 0 000-1.5zm-9 0a.75.75 0 100 1.5.75.75 0 000-1.5z" />
+        </svg>
+        <span id="cart-count" class="absolute -top-2 -right-2 text-xs rounded-full bg-amber-500 text-white px-1.5 py-0.5">0</span>
+      </a>
+      <button id="menuBtn" class="md:hidden border rounded-full p-2 hover:bg-slate-50" aria-label="Open Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 20 20" fill="currentColor"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileNav" class="md:hidden hidden border-t bg-white">
+    <nav class="container mx-auto px-4 py-3 flex flex-col gap-3">
+      <a href="shop.html" class="hover:text-amber-600">Shop</a>
+      <a href="about.html" class="hover:text-amber-600">About</a>
+      <a href="contact.html" class="hover:text-amber-600">Contact</a>
+    </nav>
+  </div>
+</header>
+
+  
+<section class="container mx-auto px-4 py-12" id="product-detail">
+  <!-- Filled via JS using ?id= in URL -->
+</section>
+<script src="assets/js/product.js"></script>
+
+  
+<footer class="border-t mt-16">
+  <div class="container mx-auto px-4 py-12 grid md:grid-cols-4 gap-8 text-sm">
+    <div>
+      <div class="flex items-center gap-2 mb-3">
+        <img src="assets/icons/favicon-32.png" class="w-6 h-6 rounded-full ring-1 ring-amber-400/50" alt="Aurelia Luxe">
+        <span class="font-semibold">Aurelia Luxe</span>
+      </div>
+      <p class="text-slate-600">Clean, cruelty-free, and exquisitely crafted. Beauty that feels like luxury.</p>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Shop</h4>
+      <ul class="space-y-2">
+        <li><a class="hover:text-amber-600" href="shop.html#skincare">Skincare</a></li>
+        <li><a class="hover:text-amber-600" href="shop.html#makeup">Makeup</a></li>
+        <li><a class="hover:text-amber-600" href="shop.html#fragrance">Fragrance</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Company</h4>
+      <ul class="space-y-2">
+        <li><a class="hover:text-amber-600" href="about.html">About</a></li>
+        <li><a class="hover:text-amber-600" href="contact.html">Contact</a></li>
+        <li><a class="hover:text-amber-600" href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-semibold mb-3">Get 10% Off</h4>
+      <p class="text-slate-600 mb-3">Join our list for early access to releases.</p>
+      <form class="flex gap-2">
+        <input type="email" placeholder="you@example.com" class="border rounded-full px-4 py-2 w-full">
+        <button class="rounded-full bg-black text-white px-4 py-2 hover:bg-slate-800">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="text-center text-xs text-slate-500 pb-10">© 2025 Aurelia Luxe. All rights reserved.</div>
+</footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>
